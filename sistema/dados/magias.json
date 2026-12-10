@@ -1,0 +1,240 @@
+{
+    "magias_fogo": {
+        "magia1": {
+            "nome": "Bola de Fogo",
+            "elemento": "Fogo",
+            "dano": 20,
+            "custo_mana": 10,
+            "descricao": "Lança uma bola de fogo que causa dano ao inimigo."
+        },
+        "magia2": {
+            "nome": "Explosão Flamejante",
+            "elemento": "Fogo",
+            "dano": 40,
+            "custo_mana": 30,
+            "descricao": "Cria uma explosão de chamas ao atingir o inimigo."
+        },
+        "magia3": {
+            "nome": "Rajada em brasa",
+            "elemento": "Fogo",
+            "dano": 30,
+            "custo_mana": 20,
+            "descricao": "Dispara uma rajada de chamas que causa dano ao inimigo."
+        }
+    },
+
+    "magias_agua": {
+        "magia1": {
+            "nome": "Esguixo de Água",
+            "elemento": "Água",
+            "dano": 20,
+            "custo_mana": 10,
+            "descricao": "Dispara um jato de água que causa dano ao inimigo."
+        },
+        "magia2": {
+            "nome": "Tsunami",
+            "elemento": "Água",
+            "dano": 40,
+            "custo_mana": 30,
+            "descricao": "Cria uma grande onda que causa dano ao inimigo."
+        },
+        "magia3": {
+            "nome": "Chuva",
+            "elemento": "Água",
+            "dano": 0,
+            "custo_mana": 30,
+            "descricao": "Cria uma chuva cortante que causa dano ao inimigo."
+        }
+    },
+
+    "magias_terra": {
+        "magia1": {
+            "nome": "Cascalho Cortante",
+            "elemento": "Terra",
+            "dano": 20,
+            "custo_mana": 10,
+            "descricao": "Dispara pequenas pedras afiadas que causam dano ao inimigo."
+        },
+        "magia2": {
+            "nome": "Terremoto",
+            "elemento": "Terra",
+            "dano": 40,
+            "custo_mana": 30,
+            "descricao": "Causa um terremoto que causa grande dano ao inimigo na área."
+        },
+        "magia3": {
+            "nome": "Estalaquitites",
+            "elemento": "Terra",
+            "dano": 30,
+           "custo_mana": 20,
+           "descricao": "Dispara estalactites do chão que causam dano ao inimigo."  
+        }
+    },
+
+    "magias_ar": {
+        "magia1": {
+            "nome": "Rajada de Vento",
+            "elemento": "Ar",
+            "dano": 20,
+            "custo_mana": 10,
+            "descricao": "Dispara uma rajada de vento que causa dano ao inimigo."
+        },
+        "magia2": {
+            "nome": "Tornado",
+            "elemento": "Ar",
+            "dano": 40,
+            "custo_mana": 30,
+            "descricao": "Cria um tornado que causa grande dano ao inimigo na área."
+        },
+        "magia3": {
+            "nome": "Furacão",
+            "elemento": "Ar",
+            "dano": 30,
+            "custo_mana": 20,
+            "descricao": "Cria um furacão que causa dano ao inimigo."
+        }
+    },
+
+    "magias_gelo": {
+        "magia1": {
+            "nome": "Lança de Gelo",
+            "elemento": "Gelo",
+            "dano": 20,
+            "custo_mana": 10,
+            "descricao": "Dispara uma lança de gelo que causa dano ao inimigo."
+        },
+        "magia2": {
+            "nome": "Tempestade de Neve",
+            "elemento": "Gelo",
+            "dano": 40,
+            "custo_mana": 30,
+            "descricao": "Cria uma tempestade de neve que causa grande dano ao inimigo na área."
+        },
+        "magia3": {
+            "nome": "Congelamento",
+            "elemento": "Gelo",
+            "dano": 30,
+            "custo_mana": 20,
+            "descricao": "Congela o inimigo, causando danopor frio."
+        }
+    },
+
+    "magias_luz": {
+        "magia1": {
+            "nome": "Raio de Luz",
+            "elemento": "Luz",
+            "dano": 20,
+            "custo_mana": 10,
+            "descricao": "Dispara um raio de luz que causa dano ao inimigo."
+        },
+        "magia2": {
+            "nome": "Explosão de Luz",
+            "elemento": "Luz",
+            "dano": 40,
+            "custo_mana": 30,
+            "descricao": "Cria uma explosão de luz que causa grande dano ao inimigo na área."
+        },
+        "magia3": {
+            "nome": "espectro de cores",
+            "elemento": "Luz",
+            "dano": 30,
+            "custo_mana": 20,
+            "descricao": "Dispara feixes de luz colorida contra o inimigo"
+        }
+    },
+
+    "magias_trevas": {
+        "magia1": {
+            "nome": "Sombra Cortante",
+            "elemento": "Trevas",
+            "dano": 20,
+            "custo_mana": 10,
+            "descricao": "Dispara uma lâmina de sombra que causa dano ao inimigo."
+        },
+        "magia2": {
+            "nome": "Explosão Sombria",
+            "elemento": "Trevas",
+            "dano": 40,
+            "custo_mana": 30,
+            "descricao": "Cria uma explosão de trevas que causa grande dano ao inimigo na área."
+        },
+        "magia3": {
+            "nome": "Manto das Trevas",
+            "elemento": "Trevas",
+            "dano": 30,
+            "custo_mana": 20,
+            "descricao": "Cobre o inimigo com trevas, causando dano."
+        }
+    },
+
+    "magias_raio": {
+        "magia1": {            "nome": "Raio Elétrico",
+            "elemento": "Raio",
+            "dano": 20,
+            "custo_mana": 10,
+            "descricao": "Dispara um raio elétrico que causa dano ao inimigo."
+        },
+        "magia2": {
+            "nome": "Tempestade Elétrica",
+            "elemento": "Raio",
+            "dano": 40,
+            "custo_mana" : 30,
+            "descricao": "Cria uma tempestade elétrica que causa grande dano ao inimigo na área."
+        },
+        "magia3": {
+            "nome": "Descarrego",
+            "elemento": "Raio",
+            "dano" : 30,
+            "custo_mana" : 20,
+            "descricao" : "Descarrega eletricidade no inimigo, causando dano."
+        }
+    },
+
+    "magias_natureza": {
+        "magia1": {
+            "nome": "Espinhos Crescentes",
+           "elemento": "Natureza",
+            "dano": 20,
+            "custo_mana" : 10,
+            "descricao" : "Faz crescer espinhos que causam dano ao inimigo."    
+        },
+        "magia2": {
+            "nome": "Raízes Enredantes",
+            "elemento": "Natureza",
+            "dano": 40,
+            "custo_mana": 30,
+            "descricao": "Faz crescer raízes que prendem e causam dano ao inimigo."
+        },
+        "magia3": {
+            "nome": "Belas flores",
+            "elemento": "Natureza",
+            "dano": 30,
+            "custo_mana": 20,
+            "descricao": "Cria flores emissoras que de um = pólen que causa dano ao inimigo."
+        }
+    },
+
+    "magias_veneno": { 
+        "magia1": {
+            "nome": "Dardo Venenoso",
+            "elemento": "Veneno",
+            "dano": 20,
+            "custo_mana": 10,
+            "descricao": "Dispara um dardo envenenado que causa dano ao inimigo."
+        },
+        "magia2": {
+            "nome": "Nuvem Tóxica",
+            "elemento": "Veneno",
+            "dano": 40,
+            "custo_mana": 30,
+            "descricao": "Cria uma nuvem de veneno que causa grande dano ao inimigo na área."
+        },
+        "magia3": {
+            "nome": "Substância Corrosiva",
+            "elemento": "Veneno",
+            "dano": 30,
+            "custo_mana": 20,
+            "descricao": "Aplica uma substância corrosiva no inimigo, causando dano."
+        }
+    }
+}

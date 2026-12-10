@@ -1,0 +1,61 @@
+{
+    "1": {
+        "classe": "Guerreiro", 
+        "arma_inicial": "Espada de Madeira", 
+        "vida": 100,
+        "ataque": 20,
+        "defesa": 15,
+        "agilidade": 10,
+        "mana": 0
+    },
+
+    "2": {
+        "classe": "Mago", 
+        "arma_inicial": "Cajado Rústico", 
+        "vida": 80, 
+        "ataque": 25, 
+        "defesa": 10, 
+        "agilidade": 5, 
+        "mana": 100
+    },
+    
+    "3": {
+        "classe": "Arqueiro", 
+        "arma_inicial": "Arco velho", 
+        "vida": 90, 
+        "ataque": 18, 
+        "defesa": 12, 
+        "agilidade": 15, 
+        "mana": 0
+    },
+
+    "4": {
+        "classe": "Assassino", 
+        "arma_inicial": "Adaga enferrujada", 
+        "vida": 85, 
+        "ataque": 22, 
+        "defesa": 10, 
+        "agilidade": 20, 
+        "mana": 0
+    },
+
+    "5": {
+        "classe": "Paladino", 
+        "arma_inicial": "Espada Sagrada simples", 
+        "vida": 110, 
+        "ataque": 18, 
+        "defesa": 20, 
+        "agilidade": 8, 
+        "mana": 50
+    },
+
+   "6": {
+        "classe": "Bárbaro", 
+       "arma_inicial": "Machado de Pedra", 
+       "vida": 120, 
+       "ataque": 25, 
+       "defesa": 10, 
+       "agilidade": 5, 
+       "mana": 0
+    }
+}

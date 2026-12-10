@@ -1,0 +1,61 @@
+{
+    "Fogo": {
+        "descricao": "O elemento do fogo é associado à destruição e à paixão. Personagens com afinidade com o fogo podem causar grandes danos aos inimigos, mas também podem ser vulneráveis a ataques de água.",
+        "fraqueza": "Água, Ar e Raio",
+        "fortaleza": "Gelo, Luz e Trevas"
+    },
+    
+    "Água": {
+        "descricao": "O elemento da água é associado à cura e à adaptabilidade. Personagens com afinidade com a água podem curar aliados e se adaptar a diferentes situações, mas podem ser vulneráveis a ataques de eletricidade.",
+        "fraqueza": "Gelo, Natureza e Veneno",
+        "fortaleza": "Fogo, Terra e Luz"
+    },
+
+    "Terra": {
+        "descricao": "O elemento da terra é associado à resistência e à estabilidade. Personagens com afinidade com a terra podem resistir a ataques inimigos e proteger aliados, mas podem ser vulneráveis a ataques de vento.",
+        "fraqueza": "Água, Trevas e Natureza",
+        "fortaleza": "Ar, Raio e Veneno"
+    },
+
+    "Ar": {
+        "descricao": "O elemento do ar é associado à velocidade e à liberdade. Personagens com afinidade com o ar podem se mover rapidamente e atacar de diferentes ângulos, mas podem ser vulneráveis a ataques de terra.",
+        "fraqueza": "Terra, Gelo e Raio",
+        "fortaleza": "Fogo, Luz e Veneno"
+    },
+
+    "Gelo": {
+        "descricao": "O elemento do gelo é associado à lentidão e ao controle. Personagens com afinidade com o gelo podem retardar inimigos e controlar o campo de batalha, mas podem ser vulneráveis a ataques de fogo.",
+        "fraqueza": "Fogo, Luz e Raio",
+        "fortaleza": "Água, Ar e Natureza"
+    },
+
+    "Luz": {
+        "descricao": "O elemento da luz é associado à cura e à proteção. Personagens com afinidade com a luz podem curar aliados e proteger contra ataques inimigos, mas podem ser vulneráveis a ataques de trevas.",
+        "fraqueza": "Fogo, Água e Ar",
+        "fortaleza": "Gelo, Trevas e Veneno"
+    },
+
+    "Trevas": {
+        "descricao": "O elemento das trevas é associado à destruição e ao medo. Personagens com afinidade com as trevas podem causar grandes danos aos inimigos e instilar medo, mas podem ser vulneráveis a ataques de luz.",
+        "fraqueza": "Fogo, Luz e Veneno",
+        "fortaleza": "Terra, Raio e Natureza"
+    },
+
+    "Raio": {
+        "descricao": "O elemento do raio é associado à velocidade e à eletricidade. Personagens com afinidade com o raio podem atacar rapidamente e causar danos elétricos, mas podem ser vulneráveis a ataques de terra.",
+        "fraqueza": "Terra, Trevas e Natureza",
+        "fortaleza": "Fogo, Ar e Gelo"
+    },
+
+    "Natureza": {
+        "descricao": "O elemento da natureza é associado à vida e ao crescimento. Personagens com afinidade com a natureza podem curar aliados e causar danos com plantas, mas podem ser vulneráveis a ataques de fogo.",
+        "fraqueza": "Gelo, Trevas e Veneno",
+        "fortaleza": "Água, Terra e Raio"
+    },
+
+    "Veneno": {
+        "descricao": "O elemento do veneno é associado à corrupção e à doença. Personagens com afinidade com o veneno podem envenenar inimigos e causar danos ao longo do tempo, mas podem ser vulneráveis a ataques de cura.",
+        "fraqueza": "Terra, Ar e Luz",
+        "fortaleza": "Água, Trevas e Natureza"
+    }
+}

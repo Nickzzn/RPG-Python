@@ -1,11 +1,10 @@
 import time
 import random
-import os
-import sys
+
 from sistema.gerenciar_dados import carregar_json 
 from sistema.texto_animado import texto, pergunta, quebrar_texto 
 from sistema.personaegem import Personagem
-from sistema.salas_masmorra import Salas
+from sistema.salas_masmorra import Salas, tamanho_recompensa
 from sistema.itens import Item, arma, pocoes, armaduras
 
 try:
@@ -121,7 +120,8 @@ def aplicar_pontos(pnts):
         "[1] Vida",
         "[2] Ataque",
         "[3] Defesa",
-        "[4] Mana"]
+        "[4] Agilidade",
+        "[5] Mana"]
 
         try:
             
@@ -129,13 +129,14 @@ def aplicar_pontos(pnts):
             melhoria = int(pergunta("Qual dos atributos deseja melhorar? "))
 
         except ValueError:
-            texto("Opção inválida. Por favor, escolha um número entre 1 e 4.")
+            texto("Opção inválida. Por favor, escolha um número entre 1 e 5.")
             continue
         
         if melhoria == 1:
             quebrar_texto()
             texto("Você recebeu mais 10 de vida maxima")
             personagem.vida_max += 10
+            personagem.vida += min(personagem.vida_max, personagem.vida + 10)
             pnts -= 1
             personagem.pontos = pnts
 
@@ -143,7 +144,7 @@ def aplicar_pontos(pnts):
             quebrar_texto()
             texto("Você recebeu mais 5 de ataque")
             personagem.ataque += 5
-            pnts -= 1
+            pnts -= 1 
             personagem.pontos = pnts
 
         elif melhoria == 3:
@@ -153,13 +154,21 @@ def aplicar_pontos(pnts):
             pnts -= 1
             personagem.pontos = pnts
 
-        elif melhoria == 4 and personagem.classe == "Mago":
+        elif melhoria == 4:
+            quebrar_texto()
+            texto("Você recebeu mais 10 de agilidade")
+            personagem.agilidade += 10
+            pnts -= 1
+            personagem.pontos = pnts
+
+        elif melhoria == 5 and personagem.mana_max > 0:
             quebrar_texto()
             texto("Você recebeu mais 10 de mana maxima")
             personagem.mana_max += 10
+            personagem.mana = min(personagem.mana_max, personagem.mana + 10)
             pnts -= 1
             personagem.pontos = pnts
-            
+
         else:
             texto("Opção inválida. Para mana, escolha apenas personagens da classe Mago.")
             continue
@@ -683,27 +692,27 @@ while True:
                                             for i, magia in enumerate(magias_disponiveis, start=1)
                                         ]
                                         texto(texto_magias)
-
                                         try:
-                                            escolha_magia = int(pergunta("Escolha uma magia para usar: ")) - 1
-                                            quebrar_texto()
-                                            if escolha_magia < 0:
-                                                raise IndexError
-                                            magia_escolhida = magias_disponiveis[escolha_magia]
-
-                                            if personagem.mana >= magia_escolhida.custo_mana:
-                                                personagem.mana -= magia_escolhida.custo_mana
-                                                defesa_adicional = obter_defesa_adicional()
-                                                dano_calculado  = calcular_dano(personagem.buff_forca, personagem.ataque + magia_escolhida.dano, monstro.ataque, defesa_adicional, personagem.defesa + personagem.buff_defesa, monstro.defesa, personagem.elemento, monstro.elemento, sala_nova.elemento)                                    
-                                                monstro.vida -= dano_calculado[0]
-
-                                            else:
-                                                texto("Mana insuficiente para usar essa magia. \n")
-                                                continue
-                                            
-                                        except (ValueError, IndexError):
-                                            texto("Opção inválida. Por favor, escolha uma magia válida. \n")
+                                            escolha_magia = int(pergunta("Escolha uma magia para usar: "))
+                                        except ValueError:
+                                            texto("Opção inválida.")
                                             continue
+
+                                        if escolha_magia < 1 or escolha_magia > len(magias_disponiveis):
+                                            texto("Opção inválida.")
+                                            continue
+
+                                        magia_escolhida = magias_disponiveis[escolha_magia - 1]
+                                        if personagem.mana >= magia_escolhida.custo_mana:
+                                            personagem.mana -= magia_escolhida.custo_mana
+                                            defesa_adicional = obter_defesa_adicional()
+                                            dano_calculado  = calcular_dano(personagem.buff_forca, personagem.ataque + magia_escolhida.dano, monstro.ataque, defesa_adicional, personagem.defesa + personagem.buff_defesa, monstro.defesa, personagem.elemento, monstro.elemento, sala_nova.elemento)                                    
+                                            monstro.vida -= dano_calculado[0]
+
+                                        else:
+                                            texto("Mana insuficiente para usar essa magia. \n")
+                                            continue
+                                
                                         
                                     elif ataque_mago == "n":
                                         defesa_adicional = obter_defesa_adicional()
@@ -720,7 +729,7 @@ while True:
                                             monstro.vida -= dano_calculado[0]
 
                                     else:
-                                        texto("Opção invalida, digite apeans 's' ou 'n'\n")
+                                        texto("Opção invalida, digite apenas 's' ou 'n'\n")
                                         continue
                                     
                                 else:
@@ -810,7 +819,7 @@ while True:
                                     escolha_inventario = int(pergunta("Escolha uma das opções: "))
                                     
                                     if escolha_inventario == 1:
-                                        item_equipar = int(pergunta("Escolha um dos itens do seu inventario: ")) - 1
+                                        item_equipar = int(pergunta("Escolha um dos itens do seu inventário: ")) - 1
                                         if item_equipar < 0:
                                             raise IndexError
                                         item = inventario[item_equipar]
@@ -933,13 +942,13 @@ while True:
                     if personagem.vida <= 0:
                         quebrar_texto()
                         texto("Você morreu, fim de jogo.\n")
-                        recomecar = pergunta("Deseja recomeçar o jogo? (s/n) ")
-                        recomecar = recomecar.lower()
+                        recomecar = pergunta("Deseja recomeçar o jogo? (s/n) ").lower().strip()
 
                         if recomecar == "s":
                             inventario.clear()
                             equipado.clear()
                             personagem = Personagem.gerar_personagem()
+                            escolha_sala = "s"
                             break
 
                         elif recomecar == "n":
@@ -956,7 +965,7 @@ while True:
                         aplicar_exp()
                         aplicar_pontos(personagem.pontos)
 
-                if sala_nova.recompensa:
+                if sala_nova.recompensa and monstro.vida <= 0:
                     texto("\nPressione ENTER para ver a recompensa...")
                     tamanho = Recompensas.narrar_recompensa(tamanho_recompensa)
 
